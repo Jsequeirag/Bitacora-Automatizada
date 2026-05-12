@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "1778528634274-dvm3yb",
+      "createdAt": "2026-05-11T19:43:54.274Z",
+      "month": "2026-05",
+      "recipients": [
+        "joseluissequeirag@gmail.com"
+      ],
+      "totalHours": "8.01",
+      "totalAmount": "24030.00",
+      "status": "ok",
+      "message": "Reporte enviado a 1 correo(s)"
+    },
+    {
+      "id": "1778528582312-1z73ht",
+      "createdAt": "2026-05-11T19:43:02.312Z",
+      "month": "2026-05",
+      "recipients": [],
+      "totalHours": "0.00",
+      "totalAmount": "0.00",
+      "status": "error",
+      "message": "connect ENETUNREACH 2607:f8b0:400c:c13::6d:587"
+    },
+    {
+      "id": "1778528543096-3ztqkn",
+      "createdAt": "2026-05-11T19:42:23.096Z",
+      "month": "2026-05",
+      "recipients": [],
+      "totalHours": "0.00",
+      "totalAmount": "0.00",
+      "status": "error",
+      "message": "getaddrinfo ENOTFOUND smto.gmail.com"
+    }
+  ]
+}

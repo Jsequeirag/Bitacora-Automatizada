@@ -1,0 +1,56 @@
+{
+  "month": "2026-05",
+  "days": {
+    "2026-05-07": {
+      "task": "Planificacion y desarrollo",
+      "subtasks": [
+        "Configuracion del ambiente Proyecto Nomina  intelicheck",
+        "Estudio del proyecto para tener un panorama claro de su arquitectura y logica",
+        "Analisis de DB para realizar la validacion y creacion del usuario tipo Colaborador",
+        "Ajuste en BE y FE para validar y registrar colaboradores",
+        "Ajuste en BE y FE para la recuperacion de contrasena",
+        "Ajuste en el login para que reconozca los roles del usuario Pruebas para validar los cambios",
+        "Asistencia reunion de sistema de facturacion con cliente",
+        "Estudiar flujo del proyecto de Nomina para presentacion"
+      ],
+      "hourlyRate": 3000,
+      "accMs": 18900000,
+      "isRunning": false,
+      "finalized": true,
+      "date": "2026-05-07",
+      "hours": 5,
+      "minutes": 15,
+      "seconds": 0,
+      "totalHours": "5.15",
+      "amount": "15750.00"
+    },
+    "2026-05-08": {
+      "task": "Reunion con clientes",
+      "subtasks": [
+        "Reunion con clientes",
+        "Se borra nomina  de empresas de prueba(Kivora)",
+        "Creacion de usuario a Cocolife CR",
+        "Borrar info de tablas de Nomina"
+      ],
+      "hourlyRate": 3000,
+      "accMs": 9936002,
+      "isRunning": false,
+      "finalized": true,
+      "date": "2026-05-08",
+      "hours": 2,
+      "minutes": 45,
+      "seconds": 36,
+      "totalHours": "2.76",
+      "amount": "8280.00"
+    },
+    "2026-05-11": {
+      "date": "2026-05-11",
+      "task": "",
+      "subtasks": [],
+      "accMs": 0,
+      "hourlyRate": 3000,
+      "isRunning": false,
+      "finalized": false
+    }
+  }
+}
